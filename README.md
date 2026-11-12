@@ -1,6 +1,6 @@
-## " they are pure nature; they show us the unvarnished, natural truth, and are therefore fitted, as nothing else is, to give us back an attitude that accords with out basic human nature when our consciousness has strayed too far from its foundations and run into an impasse. "
+## " i wish the world were ending tomorrow. then i could take the next train, arrive at your doorstep in vienna, and say: ‘come with me, milena. we are going to love each other without scruples or fear or restraint. because the world is ending tomorrow.’ "
 </p>
-<br> wip :)
+wip :)
 </p>
 
 <!--
