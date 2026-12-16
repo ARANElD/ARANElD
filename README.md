@@ -1,6 +1,5 @@
-## " i wish the world were ending tomorrow. then i could take the next train, arrive at your doorstep in vienna, and say: ‘come with me, milena. we are going to love each other without scruples or fear or restraint. because the world is ending tomorrow.’ "
+" Fecisti nos ad te, et inquietum est cor nostrum donec resquiescat in Te. "
 </p>
-wip :)
 </p>
 
 <!--
