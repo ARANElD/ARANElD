@@ -1,4 +1,5 @@
-<p align="center"> " if you really have any free will, hold on to it. reach the ending of your story in your own way. i like you for this. "
+<p align="center">
+  <sub> " if you really have any free will, hold on to it. reach the ending of your story in your own way. i like you for this. " </sub>
 </p>
 <p align="center">
   <img width="735" height="225" alt="₊ ♡ (1)" src="https://github.com/user-attachments/assets/a3d2fce3-ecd6-4eab-8dae-07c66c09cd3d" />
