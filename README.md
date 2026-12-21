@@ -16,6 +16,5 @@
 <p align="center">
   <sub> " the future is like a labyrinth: every divergence is merely an inducement. there is only one real path. " </sub>
 </p>
-<p align="center">
-  <sub> [ata](https://nessundorma.atabook.org)
-</p>
+
+<sub> [atabook](https://nessundorma.atabook.org/)   strawpage(wip)   carrd(wip)</sub>
