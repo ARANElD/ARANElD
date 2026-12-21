@@ -13,3 +13,7 @@
 <p align="center">
 <img width="735" height="225" alt="₊ ♡" src="https://github.com/user-attachments/assets/79ae3044-1236-4ec7-9e63-6343fd62378b" />
 </p>
+<p align="center">
+  <sub> " the future is like a labyrinth: every divergence is merely an inducement. there is only one real path. " </sub>
+</p>
+  atabook   strawpage    carrd
