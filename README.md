@@ -1,3 +1,7 @@
 " if you really have any free will, hold on to it. reach the ending of your story in your own way. i like you for this. "
 </p>
+<p align="center">
+  <a href="https://github.com/kittinan/spotify-github-profile">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31cwxj5ph4jp6ovfhskxodxsnnhe&cover_image=true&theme=natemoo-re&show_offline=false&background_color=7a1541&interchange=false&profanity=false&hide_remaster=false&bar_color=b62b67&bar_color_cover=true">
+  </a>
 </p>
