@@ -1,4 +1,4 @@
-" if you really have any free will, hold on to it. reach the ending of your story in your own way. i like you for this. "
+<p align="center"> " if you really have any free will, hold on to it. reach the ending of your story in your own way. i like you for this. "
 </p>
 <p align="center">
   <a href="https://github.com/kittinan/spotify-github-profile">
