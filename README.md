@@ -1,7 +1,7 @@
 <p align="center"> " if you really have any free will, hold on to it. reach the ending of your story in your own way. i like you for this. "
 </p>
 <p align="center">
-  <img width="735" height="245" alt="₊ ♡ (1)" src="https://github.com/user-attachments/assets/a3d2fce3-ecd6-4eab-8dae-07c66c09cd3d" />
+  <img width="735" height="225" alt="₊ ♡ (1)" src="https://github.com/user-attachments/assets/a3d2fce3-ecd6-4eab-8dae-07c66c09cd3d" />
 </p>
 </p>
 <p align="center">
@@ -10,5 +10,5 @@
   </a>
 </p>
 <p align="center">
-<img width="735" height="245" alt="₊ ♡" src="https://github.com/user-attachments/assets/79ae3044-1236-4ec7-9e63-6343fd62378b" />
+<img width="735" height="225" alt="₊ ♡" src="https://github.com/user-attachments/assets/79ae3044-1236-4ec7-9e63-6343fd62378b" />
 </p>
