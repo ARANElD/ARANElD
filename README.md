@@ -16,4 +16,6 @@
 <p align="center">
   <sub> " the future is like a labyrinth: every divergence is merely an inducement. there is only one real path. " </sub>
 </p>
+<p align="center">
   atabook   strawpage    carrd
+</p>
