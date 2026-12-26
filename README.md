@@ -18,4 +18,4 @@
 </p>
 <div align="center">
 
-<sub> [atabook](https://nessundorma.atabook.org/)   strawpage(wip)   carrd(wip)</sub>
+<sub> [atabook](https://nessundorma.atabook.org/)   [strawpage](https://das-es.straw.page)   carrd(wip)</sub>
